@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name: UA Ads Autoposter (Цифрові товари та софт)
+ * Update URI: https://github.com/portallcomua/UA-Ads-Autoposter
  * Description: Єдина форма для підготовки, черги автопостингу та звітності розміщення оголошень.
  * Version: 1.4.0
  * Author: Custom Dev
@@ -460,3 +461,5 @@ class UA_Ads_Autoposter {
 }
 
 new UA_Ads_Autoposter();
+require_once __DIR__ . '/ua-repo-updater.php';
+new UA_Repo_Updater( __FILE__, 'portallcomua/UA-Ads-Autoposter', 'ua-ads-autoposter', '1.4.0', 'ua-ads-autoposter.zip', 'UA Ads Autoposter' );
